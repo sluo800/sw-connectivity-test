@@ -1,0 +1,39 @@
+name: backfill-sw
+# 申万一二级历史缺口补齐 (一次性, 手动触发): 走 trend/ 全量接口,
+# 按给定日期范围抽出缺失日, 写成 data/backfill/YYYY-MM-DD.json 并提交回仓库。
+# 手动触发: Actions 页 -> backfill-sw -> Run workflow, 填起止日期与 level。
+# 注意: 155 家全量约 230MB, 一次跑完需数分钟; 12-07 全世界无源, 不在补齐范围。
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: '起始日期 (YYYY-MM-DD, 含)'
+        required: true
+        default: '2026-12-08'
+      end:
+        description: '结束日期 (YYYY-MM-DD, 含)'
+        required: true
+        default: '2026-12-24'
+      level:
+        description: '层级 (L1 / L2 / all)'
+        required: true
+        default: 'all'
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Backfill Shenwan history
+        run: python backfill.py --start "${{ inputs.start }}" --end "${{ inputs.end }}" --level "${{ inputs.level }}"
+      - name: Commit and push data
+        run: |
+          git config user.name "sw-collector"
+          git config user.email "sw-collector@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "backfill sw data ${{ inputs.start }}~${{ inputs.end }} (${{ inputs.level }})"
+          git push
