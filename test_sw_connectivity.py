@@ -6,6 +6,7 @@
 用法: python3 test_sw_connectivity.py
 """
 import json
+import ssl
 import sys
 import urllib.parse
 import urllib.request
@@ -17,6 +18,13 @@ HEADERS = {
     "Accept": "application/json",
 }
 
+# 申万官网证书链缺 GeoTrust G2 中间证书, 正常校验会报
+# CERTIFICATE_VERIFY_FAILED (GitHub Actions 首测即因此失败)。
+# akshare 走 verify=False 能通, 这里同样跳过校验, 只测连通性。
+CTX = ssl.create_default_context()
+CTX.check_hostname = False
+CTX.verify_mode = ssl.CERT_NONE
+
 TREND_URL = "https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801010&period=DAY"
 CURRENT_URL = ("https://www.swsresearch.com/institute-sw/api/index_publish/current/"
                "?page=1&page_size=300&indextype=" + urllib.parse.quote("一级行业", safe=""))
@@ -25,7 +33,7 @@ CURRENT_URL = ("https://www.swsresearch.com/institute-sw/api/index_publish/curre
 def fetch(url, timeout=30):
     req = urllib.request.Request(url, headers=HEADERS)
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
             return {"ok": True, "status": r.status, "body": r.read()}
     except urllib.error.HTTPError as e:
         return {"ok": False, "error": "HTTP %s" % e.code}
