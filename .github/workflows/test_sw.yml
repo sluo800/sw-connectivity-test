@@ -1,0 +1,21 @@
+name: test-sw-connectivity
+# 只测一件事: 这个 GitHub Actions runner 能不能够到申万官网。
+# 手动触发: 仓库 Actions 页 -> test-sw-connectivity -> Run workflow。
+#  verdict 看日志最后一行 VERDICT; job 绿 = 可达, job 红 = 被拦。
+on:
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Test 申万官网连通性 (直连 urllib + akshare)
+        run: |
+          python test_sw_connectivity.py || true
+          pip install -q akshare pandas
+          python test_sw_connectivity.py
