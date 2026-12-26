@@ -14,8 +14,8 @@
    "close": 2455.21,
    "prev_close": 2479.46,
    "chg_pct": -0.978,
-   "volume": 2469.72,
-   "amount": 16689.58
+   "volume": 24.6972,
+   "amount": 166.8958
   },
   {
    "code": "801012",
@@ -27,8 +27,8 @@
    "close": 2151.0,
    "prev_close": 2209.38,
    "chg_pct": -2.6424,
-   "volume": 856.58,
-   "amount": 6448.42
+   "volume": 8.5658,
+   "amount": 64.4842
   },
   {
    "code": "801014",
@@ -40,8 +40,8 @@
    "close": 3329.2,
    "prev_close": 3355.72,
    "chg_pct": -0.7903,
-   "volume": 309.46,
-   "amount": 2133.83
+   "volume": 3.0946,
+   "amount": 21.3383
   },
   {
    "code": "801015",
@@ -53,8 +53,8 @@
    "close": 670.48,
    "prev_close": 712.23,
    "chg_pct": -5.8619,
-   "volume": 365.67,
-   "amount": 1223.4
+   "volume": 3.6567,
+   "amount": 12.234
   },
   {
    "code": "801016",
@@ -66,8 +66,8 @@
    "close": 2092.49,
    "prev_close": 2123.45,
    "chg_pct": -1.458,
-   "volume": 316.94,
-   "amount": 1838.71
+   "volume": 3.1694,
+   "amount": 18.3871
   },
   {
    "code": "801017",
@@ -79,8 +79,8 @@
    "close": 2831.97,
    "prev_close": 2836.86,
    "chg_pct": -0.1724,
-   "volume": 288.22,
-   "amount": 2585.52
+   "volume": 2.8822,
+   "amount": 25.8552
   },
   {
    "code": "801018",
@@ -92,8 +92,8 @@
    "close": 4246.64,
    "prev_close": 4206.39,
    "chg_pct": 0.9569,
-   "volume": 56.1,
-   "amount": 727.71
+   "volume": 0.561,
+   "amount": 7.2771
   },
   {
    "code": "801030",
@@ -105,8 +105,8 @@
    "close": 3447.89,
    "prev_close": 3506.19,
    "chg_pct": -1.6628,
-   "volume": 4072.02,
-   "amount": 47887.51
+   "volume": 40.7202,
+   "amount": 478.8751
   },
   {
    "code": "801032",
@@ -118,8 +118,8 @@
    "close": 3542.07,
    "prev_close": 3613.69,
    "chg_pct": -1.9819,
-   "volume": 277.85,
-   "amount": 1608.2
+   "volume": 2.7785,
+   "amount": 16.082
   },
   {
    "code": "801033",
@@ -131,8 +131,8 @@
    "close": 2735.16,
    "prev_close": 2771.74,
    "chg_pct": -1.3197,
-   "volume": 815.31,
-   "amount": 6651.19
+   "volume": 8.1531,
+   "amount": 66.5119
   },
   {
    "code": "801034",
@@ -144,8 +144,8 @@
    "close": 5171.5,
    "prev_close": 5241.93,
    "chg_pct": -1.3436,
-   "volume": 1286.14,
-   "amount": 16676.87
+   "volume": 12.8614,
+   "amount": 166.7687
   },
   {
    "code": "801036",
@@ -157,8 +157,8 @@
    "close": 3696.02,
    "prev_close": 3867.37,
    "chg_pct": -4.4307,
-   "volume": 630.38,
-   "amount": 11586.24
+   "volume": 6.3038,
+   "amount": 115.8624
   },
   {
    "code": "801037",
@@ -170,8 +170,8 @@
    "close": 3724.78,
    "prev_close": 3828.08,
    "chg_pct": -2.6985,
-   "volume": 172.54,
-   "amount": 2624.07
+   "volume": 1.7254,
+   "amount": 26.2407
   },
   {
    "code": "801038",
@@ -183,8 +183,8 @@
    "close": 4198.55,
    "prev_close": 4211.05,
    "chg_pct": -0.2968,
-   "volume": 845.25,
-   "amount": 7549.97
+   "volume": 8.4525,
+   "amount": 75.4997
   },
   {
    "code": "801039",
@@ -196,8 +196,8 @@
    "close": 4024.29,
    "prev_close": 4137.34,
    "chg_pct": -2.7324,
-   "volume": 44.54,
-   "amount": 1190.96
+   "volume": 0.4454,
+   "amount": 11.9096
   },
   {
    "code": "801040",
@@ -209,8 +209,8 @@
    "close": 1841.21,
    "prev_close": 1858.34,
    "chg_pct": -0.9218,
-   "volume": 1897.51,
-   "amount": 4817.98
+   "volume": 18.9751,
+   "amount": 48.1798
   },
   {
    "code": "801043",
@@ -222,8 +222,8 @@
    "close": 2462.28,
    "prev_close": 2499.56,
    "chg_pct": -1.4915,
-   "volume": 117.19,
-   "amount": 713.29
+   "volume": 1.1719,
+   "amount": 7.1329
   },
   {
    "code": "801044",
@@ -235,8 +235,8 @@
    "close": 1747.32,
    "prev_close": 1761.28,
    "chg_pct": -0.7926,
-   "volume": 1647.79,
-   "amount": 3381.66
+   "volume": 16.4779,
+   "amount": 33.8166
   },
   {
    "code": "801045",
@@ -248,8 +248,8 @@
    "close": 3346.74,
    "prev_close": 3371.99,
    "chg_pct": -0.7488,
-   "volume": 132.54,
-   "amount": 723.03
+   "volume": 1.3254,
+   "amount": 7.2303
   },
   {
    "code": "801050",
@@ -261,8 +261,8 @@
    "close": 5961.19,
    "prev_close": 6020.84,
    "chg_pct": -0.9907,
-   "volume": 3185.16,
-   "amount": 51717.4
+   "volume": 31.8516,
+   "amount": 517.174
   },
   {
    "code": "801051",
@@ -274,8 +274,8 @@
    "close": 7279.91,
    "prev_close": 7370.83,
    "chg_pct": -1.2335,
-   "volume": 685.26,
-   "amount": 10701.58
+   "volume": 6.8526,
+   "amount": 107.0158
   },
   {
    "code": "801053",
@@ -287,8 +287,8 @@
    "close": 20776.05,
    "prev_close": 21212.71,
    "chg_pct": -2.0585,
-   "volume": 250.97,
-   "amount": 4824.78
+   "volume": 2.5097,
+   "amount": 48.2478
   },
   {
    "code": "801054",
@@ -300,8 +300,8 @@
    "close": 25226.48,
    "prev_close": 25042.21,
    "chg_pct": 0.7358,
-   "volume": 662.11,
-   "amount": 18807.91
+   "volume": 6.6211,
+   "amount": 188.0791
   },
   {
    "code": "801055",
@@ -313,8 +313,8 @@
    "close": 2418.54,
    "prev_close": 2448.22,
    "chg_pct": -1.2123,
-   "volume": 1427.94,
-   "amount": 13196.02
+   "volume": 14.2794,
+   "amount": 131.9602
   },
   {
    "code": "801056",
@@ -326,8 +326,8 @@
    "close": 10775.42,
    "prev_close": 10929.33,
    "chg_pct": -1.4082,
-   "volume": 158.89,
-   "amount": 4187.11
+   "volume": 1.5889,
+   "amount": 41.8711
   },
   {
    "code": "801072",
@@ -339,8 +339,8 @@
    "close": 5900.36,
    "prev_close": 6139.4,
    "chg_pct": -3.8935,
-   "volume": 3241.49,
-   "amount": 53839.37
+   "volume": 32.4149,
+   "amount": 538.3937
   },
   {
    "code": "801074",
@@ -352,8 +352,8 @@
    "close": 8543.0,
    "prev_close": 8867.84,
    "chg_pct": -3.6631,
-   "volume": 2110.47,
-   "amount": 22288.37
+   "volume": 21.1047,
+   "amount": 222.8837
   },
   {
    "code": "801076",
@@ -365,8 +365,8 @@
    "close": 5660.2,
    "prev_close": 5693.39,
    "chg_pct": -0.583,
-   "volume": 261.7,
-   "amount": 2320.98
+   "volume": 2.617,
+   "amount": 23.2098
   },
   {
    "code": "801077",
@@ -378,8 +378,8 @@
    "close": 20194.67,
    "prev_close": 20489.71,
    "chg_pct": -1.4399,
-   "volume": 551.92,
-   "amount": 6373.38
+   "volume": 5.5192,
+   "amount": 63.7338
   },
   {
    "code": "801078",
@@ -391,8 +391,8 @@
    "close": 15507.5,
    "prev_close": 16069.65,
    "chg_pct": -3.4982,
-   "volume": 845.48,
-   "amount": 31439.62
+   "volume": 8.4548,
+   "amount": 314.3962
   },
   {
    "code": "801080",
@@ -404,8 +404,8 @@
    "close": 5815.93,
    "prev_close": 6046.4,
    "chg_pct": -3.8117,
-   "volume": 8398.63,
-   "amount": 258004.77
+   "volume": 83.9863,
+   "amount": 2580.0477
   },
   {
    "code": "801081",
@@ -417,8 +417,8 @@
    "close": 6774.35,
    "prev_close": 7035.12,
    "chg_pct": -3.7067,
-   "volume": 2512.92,
-   "amount": 146380.86
+   "volume": 25.1292,
+   "amount": 1463.8086
   },
   {
    "code": "801082",
@@ -430,8 +430,8 @@
    "close": 10769.36,
    "prev_close": 11267.59,
    "chg_pct": -4.4218,
-   "volume": 332.02,
-   "amount": 6349.84
+   "volume": 3.3202,
+   "amount": 63.4984
   },
   {
    "code": "801083",
@@ -443,8 +443,8 @@
    "close": 11505.49,
    "prev_close": 12003.49,
    "chg_pct": -4.1488,
-   "volume": 995.5,
-   "amount": 36355.63
+   "volume": 9.955,
+   "amount": 363.5563
   },
   {
    "code": "801084",
@@ -456,8 +456,8 @@
    "close": 1332.07,
    "prev_close": 1380.82,
    "chg_pct": -3.5305,
-   "volume": 2273.38,
-   "amount": 20795.42
+   "volume": 22.7338,
+   "amount": 207.9542
   },
   {
    "code": "801085",
@@ -469,8 +469,8 @@
    "close": 7400.22,
    "prev_close": 7724.6,
    "chg_pct": -4.1993,
-   "volume": 1784.92,
-   "amount": 35185.62
+   "volume": 17.8492,
+   "amount": 351.8562
   },
   {
    "code": "801086",
@@ -482,8 +482,8 @@
    "close": 7999.68,
    "prev_close": 8261.51,
    "chg_pct": -3.1693,
-   "volume": 499.89,
-   "amount": 12937.4
+   "volume": 4.9989,
+   "amount": 129.374
   },
   {
    "code": "801092",
@@ -495,8 +495,8 @@
    "close": 421.28,
    "prev_close": 439.01,
    "chg_pct": -4.0386,
-   "volume": 138.68,
-   "amount": 1071.65
+   "volume": 1.3868,
+   "amount": 10.7165
   },
   {
    "code": "801093",
@@ -508,8 +508,8 @@
    "close": 6485.27,
    "prev_close": 6680.07,
    "chg_pct": -2.9161,
-   "volume": 3668.51,
-   "amount": 57568.59
+   "volume": 36.6851,
+   "amount": 575.6859
   },
   {
    "code": "801095",
@@ -521,8 +521,8 @@
    "close": 11638.93,
    "prev_close": 11678.29,
    "chg_pct": -0.337,
-   "volume": 284.24,
-   "amount": 3191.23
+   "volume": 2.8424,
+   "amount": 31.9123
   },
   {
    "code": "801096",
@@ -534,8 +534,8 @@
    "close": 5975.54,
    "prev_close": 5991.39,
    "chg_pct": -0.2645,
-   "volume": 226.37,
-   "amount": 1932.5
+   "volume": 2.2637,
+   "amount": 19.325
   },
   {
    "code": "801101",
@@ -547,8 +547,8 @@
    "close": 2551.54,
    "prev_close": 2580.75,
    "chg_pct": -1.1318,
-   "volume": 1449.7,
-   "amount": 25990.48
+   "volume": 14.497,
+   "amount": 259.9048
   },
   {
    "code": "801102",
@@ -560,8 +560,8 @@
    "close": 4856.24,
    "prev_close": 5061.08,
    "chg_pct": -4.0474,
-   "volume": 1818.11,
-   "amount": 65421.0
+   "volume": 18.1811,
+   "amount": 654.21
   },
   {
    "code": "801103",
@@ -573,8 +573,8 @@
    "close": 4144.59,
    "prev_close": 4270.11,
    "chg_pct": -2.9395,
-   "volume": 3646.79,
-   "amount": 48727.55
+   "volume": 36.4679,
+   "amount": 487.2755
   },
   {
    "code": "801104",
@@ -586,8 +586,8 @@
    "close": 5216.69,
    "prev_close": 5228.51,
    "chg_pct": -0.2261,
-   "volume": 2903.85,
-   "amount": 48972.44
+   "volume": 29.0385,
+   "amount": 489.7244
   },
   {
    "code": "801110",
@@ -599,8 +599,8 @@
    "close": 8979.71,
    "prev_close": 8982.49,
    "chg_pct": -0.0309,
-   "volume": 1762.33,
-   "amount": 22746.82
+   "volume": 17.6233,
+   "amount": 227.4682
   },
   {
    "code": "801111",
@@ -612,8 +612,8 @@
    "close": 20909.45,
    "prev_close": 20648.67,
    "chg_pct": 1.2629,
-   "volume": 208.38,
-   "amount": 4848.64
+   "volume": 2.0838,
+   "amount": 48.4864
   },
   {
    "code": "801112",
@@ -625,8 +625,8 @@
    "close": 1796.14,
    "prev_close": 1838.19,
    "chg_pct": -2.2876,
-   "volume": 303.71,
-   "amount": 2434.81
+   "volume": 3.0371,
+   "amount": 24.3481
   },
   {
    "code": "801113",
@@ -638,8 +638,8 @@
    "close": 5016.02,
    "prev_close": 5104.05,
    "chg_pct": -1.7247,
-   "volume": 276.66,
-   "amount": 4099.54
+   "volume": 2.7666,
+   "amount": 40.9954
   },
   {
    "code": "801114",
@@ -651,8 +651,8 @@
    "close": 6702.23,
    "prev_close": 6921.0,
    "chg_pct": -3.161,
-   "volume": 93.6,
-   "amount": 718.12
+   "volume": 0.936,
+   "amount": 7.1812
   },
   {
    "code": "801115",
@@ -664,8 +664,8 @@
    "close": 4051.71,
    "prev_close": 4202.53,
    "chg_pct": -3.5888,
-   "volume": 424.09,
-   "amount": 3374.6
+   "volume": 4.2409,
+   "amount": 33.746
   },
   {
    "code": "801116",
@@ -677,8 +677,8 @@
    "close": 5830.73,
    "prev_close": 5993.7,
    "chg_pct": -2.719,
-   "volume": 429.76,
-   "amount": 7111.76
+   "volume": 4.2976,
+   "amount": 71.1176
   },
   {
    "code": "801120",
@@ -690,8 +690,8 @@
    "close": 15437.5,
    "prev_close": 15415.17,
    "chg_pct": 0.1449,
-   "volume": 1366.26,
-   "amount": 22340.95
+   "volume": 13.6626,
+   "amount": 223.4095
   },
   {
    "code": "801124",
@@ -703,8 +703,8 @@
    "close": 12245.04,
    "prev_close": 12361.04,
    "chg_pct": -0.9384,
-   "volume": 307.53,
-   "amount": 2169.03
+   "volume": 3.0753,
+   "amount": 21.6903
   },
   {
    "code": "801125",
@@ -716,8 +716,8 @@
    "close": 41550.65,
    "prev_close": 41395.77,
    "chg_pct": 0.3741,
-   "volume": 142.09,
-   "amount": 8356.82
+   "volume": 1.4209,
+   "amount": 83.5682
   },
   {
    "code": "801126",
@@ -729,8 +729,8 @@
    "close": 3486.97,
    "prev_close": 3493.46,
    "chg_pct": -0.1858,
-   "volume": 123.43,
-   "amount": 1850.97
+   "volume": 1.2343,
+   "amount": 18.5097
   },
   {
    "code": "801127",
@@ -742,8 +742,8 @@
    "close": 7959.58,
    "prev_close": 7925.87,
    "chg_pct": 0.4253,
-   "volume": 282.4,
-   "amount": 4281.76
+   "volume": 2.824,
+   "amount": 42.8176
   },
   {
    "code": "801128",
@@ -755,8 +755,8 @@
    "close": 1559.49,
    "prev_close": 1590.98,
    "chg_pct": -1.9793,
-   "volume": 285.24,
-   "amount": 2831.92
+   "volume": 2.8524,
+   "amount": 28.3192
   },
   {
    "code": "801129",
@@ -768,8 +768,8 @@
    "close": 6569.94,
    "prev_close": 6612.8,
    "chg_pct": -0.6481,
-   "volume": 225.57,
-   "amount": 2850.46
+   "volume": 2.2557,
+   "amount": 28.5046
   },
   {
    "code": "801130",
@@ -781,8 +781,8 @@
    "close": 1429.84,
    "prev_close": 1447.18,
    "chg_pct": -1.1982,
-   "volume": 1133.82,
-   "amount": 9304.76
+   "volume": 11.3382,
+   "amount": 93.0476
   },
   {
    "code": "801131",
@@ -794,8 +794,8 @@
    "close": 1572.37,
    "prev_close": 1592.65,
    "chg_pct": -1.2733,
-   "volume": 312.07,
-   "amount": 1966.56
+   "volume": 3.1207,
+   "amount": 19.6656
   },
   {
    "code": "801132",
@@ -807,8 +807,8 @@
    "close": 1387.62,
    "prev_close": 1409.01,
    "chg_pct": -1.5181,
-   "volume": 586.72,
-   "amount": 4921.76
+   "volume": 5.8672,
+   "amount": 49.2176
   },
   {
    "code": "801133",
@@ -820,8 +820,8 @@
    "close": 1299.57,
    "prev_close": 1300.96,
    "chg_pct": -0.1068,
-   "volume": 235.03,
-   "amount": 2416.44
+   "volume": 2.3503,
+   "amount": 24.1644
   },
   {
    "code": "801140",
@@ -833,8 +833,8 @@
    "close": 1803.2,
    "prev_close": 1841.99,
    "chg_pct": -2.1059,
-   "volume": 1841.4,
-   "amount": 14603.45
+   "volume": 18.414,
+   "amount": 146.0345
   },
   {
    "code": "801141",
@@ -846,8 +846,8 @@
    "close": 2293.83,
    "prev_close": 2346.42,
    "chg_pct": -2.2413,
-   "volume": 754.51,
-   "amount": 5472.07
+   "volume": 7.5451,
+   "amount": 54.7207
   },
   {
    "code": "801142",
@@ -859,8 +859,8 @@
    "close": 1444.67,
    "prev_close": 1479.85,
    "chg_pct": -2.3773,
-   "volume": 477.41,
-   "amount": 5057.31
+   "volume": 4.7741,
+   "amount": 50.5731
   },
   {
    "code": "801143",
@@ -872,8 +872,8 @@
    "close": 1788.21,
    "prev_close": 1808.15,
    "chg_pct": -1.1028,
-   "volume": 524.51,
-   "amount": 2966.37
+   "volume": 5.2451,
+   "amount": 29.6637
   },
   {
    "code": "801145",
@@ -885,8 +885,8 @@
    "close": 1387.05,
    "prev_close": 1424.78,
    "chg_pct": -2.6481,
-   "volume": 84.97,
-   "amount": 1107.69
+   "volume": 0.8497,
+   "amount": 11.0769
   },
   {
    "code": "801150",
@@ -898,8 +898,8 @@
    "close": 7129.19,
    "prev_close": 7237.0,
    "chg_pct": -1.4897,
-   "volume": 4565.79,
-   "amount": 63348.49
+   "volume": 45.6579,
+   "amount": 633.4849
   },
   {
    "code": "801151",
@@ -911,8 +911,8 @@
    "close": 9770.14,
    "prev_close": 9955.64,
    "chg_pct": -1.8633,
-   "volume": 1587.88,
-   "amount": 17576.41
+   "volume": 15.8788,
+   "amount": 175.7641
   },
   {
    "code": "801152",
@@ -924,8 +924,8 @@
    "close": 4662.98,
    "prev_close": 4737.73,
    "chg_pct": -1.5778,
-   "volume": 278.95,
-   "amount": 6780.52
+   "volume": 2.7895,
+   "amount": 67.8052
   },
   {
    "code": "801153",
@@ -937,8 +937,8 @@
    "close": 5445.23,
    "prev_close": 5538.63,
    "chg_pct": -1.6863,
-   "volume": 553.07,
-   "amount": 12422.19
+   "volume": 5.5307,
+   "amount": 124.2219
   },
   {
    "code": "801154",
@@ -950,8 +950,8 @@
    "close": 4504.28,
    "prev_close": 4522.02,
    "chg_pct": -0.3923,
-   "volume": 510.47,
-   "amount": 3844.7
+   "volume": 5.1047,
+   "amount": 38.447
   },
   {
    "code": "801155",
@@ -963,8 +963,8 @@
    "close": 5405.66,
    "prev_close": 5388.66,
    "chg_pct": 0.3155,
-   "volume": 685.2,
-   "amount": 6517.53
+   "volume": 6.852,
+   "amount": 65.1753
   },
   {
    "code": "801156",
@@ -976,8 +976,8 @@
    "close": 7877.5,
    "prev_close": 8038.3,
    "chg_pct": -2.0004,
-   "volume": 950.22,
-   "amount": 16207.14
+   "volume": 9.5022,
+   "amount": 162.0714
   },
   {
    "code": "801160",
@@ -989,8 +989,8 @@
    "close": 2349.16,
    "prev_close": 2360.5,
    "chg_pct": -0.4804,
-   "volume": 3663.0,
-   "amount": 20989.45
+   "volume": 36.63,
+   "amount": 209.8945
   },
   {
    "code": "801161",
@@ -1002,8 +1002,8 @@
    "close": 3099.58,
    "prev_close": 3113.82,
    "chg_pct": -0.4573,
-   "volume": 3368.08,
-   "amount": 18102.3
+   "volume": 33.6808,
+   "amount": 181.023
   },
   {
    "code": "801163",
@@ -1015,8 +1015,8 @@
    "close": 2838.56,
    "prev_close": 2860.16,
    "chg_pct": -0.7552,
-   "volume": 294.92,
-   "amount": 2887.15
+   "volume": 2.9492,
+   "amount": 28.8715
   },
   {
    "code": "801170",
@@ -1028,8 +1028,8 @@
    "close": 2095.09,
    "prev_close": 2087.62,
    "chg_pct": 0.3578,
-   "volume": 2515.8,
-   "amount": 16394.98
+   "volume": 25.158,
+   "amount": 163.9498
   },
   {
    "code": "801178",
@@ -1041,8 +1041,8 @@
    "close": 4087.33,
    "prev_close": 4084.87,
    "chg_pct": 0.0602,
-   "volume": 424.47,
-   "amount": 3849.44
+   "volume": 4.2447,
+   "amount": 38.4944
   },
   {
    "code": "801179",
@@ -1054,8 +1054,8 @@
    "close": 1555.79,
    "prev_close": 1544.58,
    "chg_pct": 0.7258,
-   "volume": 735.52,
-   "amount": 4262.08
+   "volume": 7.3552,
+   "amount": 42.6208
   },
   {
    "code": "801180",
@@ -1067,8 +1067,8 @@
    "close": 1506.86,
    "prev_close": 1552.08,
    "chg_pct": -2.9135,
-   "volume": 3762.75,
-   "amount": 12678.43
+   "volume": 37.6275,
+   "amount": 126.7843
   },
   {
    "code": "801181",
@@ -1080,8 +1080,8 @@
    "close": 1724.75,
    "prev_close": 1775.38,
    "chg_pct": -2.8518,
-   "volume": 3395.41,
-   "amount": 11574.86
+   "volume": 33.9541,
+   "amount": 115.7486
   },
   {
    "code": "801183",
@@ -1093,8 +1093,8 @@
    "close": 701.76,
    "prev_close": 729.17,
    "chg_pct": -3.7591,
-   "volume": 367.33,
-   "amount": 1103.56
+   "volume": 3.6733,
+   "amount": 11.0356
   },
   {
    "code": "801191",
@@ -1106,8 +1106,8 @@
    "close": 1014.45,
    "prev_close": 1013.31,
    "chg_pct": 0.1125,
-   "volume": 623.63,
-   "amount": 3506.87
+   "volume": 6.2363,
+   "amount": 35.0687
   },
   {
    "code": "801193",
@@ -1119,8 +1119,8 @@
    "close": 5412.49,
    "prev_close": 5375.76,
    "chg_pct": 0.6833,
-   "volume": 1701.36,
-   "amount": 17067.23
+   "volume": 17.0136,
+   "amount": 170.6723
   },
   {
    "code": "801194",
@@ -1132,8 +1132,8 @@
    "close": 1192.87,
    "prev_close": 1175.16,
    "chg_pct": 1.507,
-   "volume": 218.79,
-   "amount": 5480.19
+   "volume": 2.1879,
+   "amount": 54.8019
   },
   {
    "code": "801200",
@@ -1145,8 +1145,8 @@
    "close": 1551.69,
    "prev_close": 1579.72,
    "chg_pct": -1.7744,
-   "volume": 1727.34,
-   "amount": 10086.21
+   "volume": 17.2734,
+   "amount": 100.8621
   },
   {
    "code": "801202",
@@ -1158,8 +1158,8 @@
    "close": 3531.95,
    "prev_close": 3543.13,
    "chg_pct": -0.3155,
-   "volume": 123.35,
-   "amount": 685.31
+   "volume": 1.2335,
+   "amount": 6.8531
   },
   {
    "code": "801203",
@@ -1171,8 +1171,8 @@
    "close": 2370.83,
    "prev_close": 2413.09,
    "chg_pct": -1.7513,
-   "volume": 1278.23,
-   "amount": 6687.0
+   "volume": 12.7823,
+   "amount": 66.87
   },
   {
    "code": "801204",
@@ -1184,8 +1184,8 @@
    "close": 2906.31,
    "prev_close": 3017.46,
    "chg_pct": -3.6836,
-   "volume": 71.34,
-   "amount": 592.91
+   "volume": 0.7134,
+   "amount": 5.9291
   },
   {
    "code": "801206",
@@ -1197,8 +1197,8 @@
    "close": 8159.61,
    "prev_close": 8377.45,
    "chg_pct": -2.6003,
-   "volume": 225.26,
-   "amount": 1556.89
+   "volume": 2.2526,
+   "amount": 15.5689
   },
   {
    "code": "801210",
@@ -1210,8 +1210,8 @@
    "close": 6455.03,
    "prev_close": 6599.36,
    "chg_pct": -2.187,
-   "volume": 1222.05,
-   "amount": 10614.52
+   "volume": 12.2205,
+   "amount": 106.1452
   },
   {
    "code": "801218",
@@ -1223,8 +1223,8 @@
    "close": 4990.25,
    "prev_close": 5104.73,
    "chg_pct": -2.2426,
-   "volume": 181.03,
-   "amount": 2079.1
+   "volume": 1.8103,
+   "amount": 20.791
   },
   {
    "code": "801219",
@@ -1236,8 +1236,8 @@
    "close": 1579.8,
    "prev_close": 1601.63,
    "chg_pct": -1.363,
-   "volume": 235.89,
-   "amount": 2128.28
+   "volume": 2.3589,
+   "amount": 21.2828
   },
   {
    "code": "801223",
@@ -1249,8 +1249,8 @@
    "close": 1945.19,
    "prev_close": 1966.04,
    "chg_pct": -1.0605,
-   "volume": 1111.34,
-   "amount": 10402.02
+   "volume": 11.1134,
+   "amount": 104.0202
   },
   {
    "code": "801230",
@@ -1262,8 +1262,8 @@
    "close": 2932.65,
    "prev_close": 3048.52,
    "chg_pct": -3.8009,
-   "volume": 297.38,
-   "amount": 1379.8
+   "volume": 2.9738,
+   "amount": 13.798
   },
   {
    "code": "801231",
@@ -1275,8 +1275,8 @@
    "close": 2930.35,
    "prev_close": 3046.12,
    "chg_pct": -3.8006,
-   "volume": 297.38,
-   "amount": 1379.8
+   "volume": 2.9738,
+   "amount": 13.798
   },
   {
    "code": "801710",
@@ -1288,8 +1288,8 @@
    "close": 4398.83,
    "prev_close": 4495.46,
    "chg_pct": -2.1495,
-   "volume": 920.74,
-   "amount": 8025.81
+   "volume": 9.2074,
+   "amount": 80.2581
   },
   {
    "code": "801711",
@@ -1301,8 +1301,8 @@
    "close": 3642.4,
    "prev_close": 3670.68,
    "chg_pct": -0.7704,
-   "volume": 296.15,
-   "amount": 1476.11
+   "volume": 2.9615,
+   "amount": 14.7611
   },
   {
    "code": "801712",
@@ -1314,8 +1314,8 @@
    "close": 11702.61,
    "prev_close": 12128.17,
    "chg_pct": -3.5089,
-   "volume": 360.46,
-   "amount": 4417.21
+   "volume": 3.6046,
+   "amount": 44.1721
   },
   {
    "code": "801713",
@@ -1327,8 +1327,8 @@
    "close": 3801.34,
    "prev_close": 3866.58,
    "chg_pct": -1.6873,
-   "volume": 264.13,
-   "amount": 2132.49
+   "volume": 2.6413,
+   "amount": 21.3249
   },
   {
    "code": "801720",
@@ -1340,8 +1340,8 @@
    "close": 1649.97,
    "prev_close": 1679.36,
    "chg_pct": -1.7501,
-   "volume": 2569.89,
-   "amount": 13369.27
+   "volume": 25.6989,
+   "amount": 133.6927
   },
   {
    "code": "801721",
@@ -1353,8 +1353,8 @@
    "close": 2696.89,
    "prev_close": 2724.18,
    "chg_pct": -1.0018,
-   "volume": 294.51,
-   "amount": 1652.01
+   "volume": 2.9451,
+   "amount": 16.5201
   },
   {
    "code": "801722",
@@ -1366,8 +1366,8 @@
    "close": 3212.53,
    "prev_close": 3355.44,
    "chg_pct": -4.2591,
-   "volume": 848.11,
-   "amount": 2548.76
+   "volume": 8.4811,
+   "amount": 25.4876
   },
   {
    "code": "801723",
@@ -1379,8 +1379,8 @@
    "close": 1874.54,
    "prev_close": 1894.54,
    "chg_pct": -1.0557,
-   "volume": 750.53,
-   "amount": 3013.06
+   "volume": 7.5053,
+   "amount": 30.1306
   },
   {
    "code": "801724",
@@ -1392,8 +1392,8 @@
    "close": 1414.69,
    "prev_close": 1433.05,
    "chg_pct": -1.2812,
-   "volume": 441.95,
-   "amount": 3446.7
+   "volume": 4.4195,
+   "amount": 34.467
   },
   {
    "code": "801726",
@@ -1405,8 +1405,8 @@
    "close": 1549.43,
    "prev_close": 1613.65,
    "chg_pct": -3.9798,
-   "volume": 234.79,
-   "amount": 2708.74
+   "volume": 2.3479,
+   "amount": 27.0874
   },
   {
    "code": "801730",
@@ -1418,8 +1418,8 @@
    "close": 6453.69,
    "prev_close": 6550.47,
    "chg_pct": -1.4775,
-   "volume": 5297.41,
-   "amount": 79799.71
+   "volume": 52.9741,
+   "amount": 797.9971
   },
   {
    "code": "801731",
@@ -1431,8 +1431,8 @@
    "close": 10664.87,
    "prev_close": 11172.43,
    "chg_pct": -4.543,
-   "volume": 317.18,
-   "amount": 6542.27
+   "volume": 3.1718,
+   "amount": 65.4227
   },
   {
    "code": "801733",
@@ -1444,8 +1444,8 @@
    "close": 26234.23,
    "prev_close": 27130.98,
    "chg_pct": -3.3053,
-   "volume": 411.09,
-   "amount": 5585.59
+   "volume": 4.1109,
+   "amount": 55.8559
   },
   {
    "code": "801735",
@@ -1457,8 +1457,8 @@
    "close": 3677.63,
    "prev_close": 3772.67,
    "chg_pct": -2.5192,
-   "volume": 1231.73,
-   "amount": 12137.0
+   "volume": 12.3173,
+   "amount": 121.37
   },
   {
    "code": "801736",
@@ -1470,8 +1470,8 @@
    "close": 1460.93,
    "prev_close": 1501.24,
    "chg_pct": -2.6851,
-   "volume": 267.11,
-   "amount": 3048.47
+   "volume": 2.6711,
+   "amount": 30.4847
   },
   {
    "code": "801737",
@@ -1483,8 +1483,8 @@
    "close": 14710.57,
    "prev_close": 14697.96,
    "chg_pct": 0.0858,
-   "volume": 1751.94,
-   "amount": 37415.69
+   "volume": 17.5194,
+   "amount": 374.1569
   },
   {
    "code": "801738",
@@ -1496,8 +1496,8 @@
    "close": 4400.17,
    "prev_close": 4503.5,
    "chg_pct": -2.2944,
-   "volume": 1318.35,
-   "amount": 15070.67
+   "volume": 13.1835,
+   "amount": 150.7067
   },
   {
    "code": "801740",
@@ -1509,8 +1509,8 @@
    "close": 1367.49,
    "prev_close": 1380.52,
    "chg_pct": -0.9438,
-   "volume": 1441.53,
-   "amount": 28326.34
+   "volume": 14.4153,
+   "amount": 283.2634
   },
   {
    "code": "801741",
@@ -1522,8 +1522,8 @@
    "close": 17964.23,
    "prev_close": 18350.2,
    "chg_pct": -2.1034,
-   "volume": 90.68,
-   "amount": 1840.42
+   "volume": 0.9068,
+   "amount": 18.4042
   },
   {
    "code": "801742",
@@ -1535,8 +1535,8 @@
    "close": 6827.76,
    "prev_close": 6865.76,
    "chg_pct": -0.5535,
-   "volume": 393.69,
-   "amount": 8331.08
+   "volume": 3.9369,
+   "amount": 83.3108
   },
   {
    "code": "801743",
@@ -1548,8 +1548,8 @@
    "close": 12720.92,
    "prev_close": 12953.06,
    "chg_pct": -1.7922,
-   "volume": 211.12,
-   "amount": 2036.57
+   "volume": 2.1112,
+   "amount": 20.3657
   },
   {
    "code": "801744",
@@ -1561,8 +1561,8 @@
    "close": 3111.02,
    "prev_close": 3132.76,
    "chg_pct": -0.694,
-   "volume": 107.01,
-   "amount": 2688.58
+   "volume": 1.0701,
+   "amount": 26.8858
   },
   {
    "code": "801745",
@@ -1574,8 +1574,8 @@
    "close": 4701.81,
    "prev_close": 4755.49,
    "chg_pct": -1.1288,
-   "volume": 639.03,
-   "amount": 13429.68
+   "volume": 6.3903,
+   "amount": 134.2968
   },
   {
    "code": "801750",
@@ -1587,8 +1587,8 @@
    "close": 3964.56,
    "prev_close": 4020.04,
    "chg_pct": -1.3801,
-   "volume": 8000.35,
-   "amount": 123690.47
+   "volume": 80.0035,
+   "amount": 1236.9047
   },
   {
    "code": "801760",
@@ -1600,8 +1600,8 @@
    "close": 599.39,
    "prev_close": 621.82,
    "chg_pct": -3.6072,
-   "volume": 3641.63,
-   "amount": 33035.77
+   "volume": 36.4163,
+   "amount": 330.3577
   },
   {
    "code": "801764",
@@ -1613,8 +1613,8 @@
    "close": 2256.52,
    "prev_close": 2325.64,
    "chg_pct": -2.9721,
-   "volume": 868.28,
-   "amount": 6999.88
+   "volume": 8.6828,
+   "amount": 69.9988
   },
   {
    "code": "801765",
@@ -1626,8 +1626,8 @@
    "close": 2269.07,
    "prev_close": 2353.6,
    "chg_pct": -3.5915,
-   "volume": 885.09,
-   "amount": 7617.34
+   "volume": 8.8509,
+   "amount": 76.1734
   },
   {
    "code": "801766",
@@ -1639,8 +1639,8 @@
    "close": 1013.07,
    "prev_close": 1064.86,
    "chg_pct": -4.8636,
-   "volume": 971.76,
-   "amount": 6907.22
+   "volume": 9.7176,
+   "amount": 69.0722
   },
   {
    "code": "801767",
@@ -1652,8 +1652,8 @@
    "close": 1634.85,
    "prev_close": 1739.78,
    "chg_pct": -6.0312,
-   "volume": 265.65,
-   "amount": 5663.78
+   "volume": 2.6565,
+   "amount": 56.6378
   },
   {
    "code": "801769",
@@ -1665,8 +1665,8 @@
    "close": 1395.3,
    "prev_close": 1436.09,
    "chg_pct": -2.8404,
-   "volume": 380.54,
-   "amount": 4398.33
+   "volume": 3.8054,
+   "amount": 43.9833
   },
   {
    "code": "801770",
@@ -1678,8 +1678,8 @@
    "close": 4017.31,
    "prev_close": 4159.74,
    "chg_pct": -3.424,
-   "volume": 2929.46,
-   "amount": 75823.02
+   "volume": 29.2946,
+   "amount": 758.2302
   },
   {
    "code": "801780",
@@ -1691,8 +1691,8 @@
    "close": 4497.54,
    "prev_close": 4458.97,
    "chg_pct": 0.865,
-   "volume": 3235.09,
-   "amount": 27176.8
+   "volume": 32.3509,
+   "amount": 271.768
   },
   {
    "code": "801782",
@@ -1704,8 +1704,8 @@
    "close": 2292.62,
    "prev_close": 2256.09,
    "chg_pct": 1.6192,
-   "volume": 1336.32,
-   "amount": 11098.88
+   "volume": 13.3632,
+   "amount": 110.9888
   },
   {
    "code": "801783",
@@ -1717,8 +1717,8 @@
    "close": 4617.23,
    "prev_close": 4584.54,
    "chg_pct": 0.713,
-   "volume": 899.48,
-   "amount": 8558.18
+   "volume": 8.9948,
+   "amount": 85.5818
   },
   {
    "code": "801784",
@@ -1730,8 +1730,8 @@
    "close": 1160.95,
    "prev_close": 1157.68,
    "chg_pct": 0.2825,
-   "volume": 682.77,
-   "amount": 5916.53
+   "volume": 6.8277,
+   "amount": 59.1653
   },
   {
    "code": "801785",
@@ -1743,8 +1743,8 @@
    "close": 828.16,
    "prev_close": 825.6,
    "chg_pct": 0.3101,
-   "volume": 316.52,
-   "amount": 1603.22
+   "volume": 3.1652,
+   "amount": 16.0322
   },
   {
    "code": "801790",
@@ -1756,8 +1756,8 @@
    "close": 1608.95,
    "prev_close": 1594.45,
    "chg_pct": 0.9094,
-   "volume": 2543.77,
-   "amount": 26054.29
+   "volume": 25.4377,
+   "amount": 260.5429
   },
   {
    "code": "801880",
@@ -1769,8 +1769,8 @@
    "close": 5765.28,
    "prev_close": 5891.7,
    "chg_pct": -2.1457,
-   "volume": 4473.39,
-   "amount": 66175.95
+   "volume": 44.7339,
+   "amount": 661.7595
   },
   {
    "code": "801881",
@@ -1782,8 +1782,8 @@
    "close": 3392.56,
    "prev_close": 3410.49,
    "chg_pct": -0.5257,
-   "volume": 155.59,
-   "amount": 2411.98
+   "volume": 1.5559,
+   "amount": 24.1198
   },
   {
    "code": "801890",
@@ -1795,8 +1795,8 @@
    "close": 1728.42,
    "prev_close": 1785.88,
    "chg_pct": -3.2175,
-   "volume": 7011.07,
-   "amount": 116261.72
+   "volume": 70.1107,
+   "amount": 1162.6172
   },
   {
    "code": "801950",
@@ -1808,8 +1808,8 @@
    "close": 3252.74,
    "prev_close": 3256.07,
    "chg_pct": -0.1023,
-   "volume": 692.34,
-   "amount": 5538.71
+   "volume": 6.9234,
+   "amount": 55.3871
   },
   {
    "code": "801951",
@@ -1821,8 +1821,8 @@
    "close": 3784.14,
    "prev_close": 3781.5,
    "chg_pct": 0.0698,
-   "volume": 485.37,
-   "amount": 4968.01
+   "volume": 4.8537,
+   "amount": 49.6801
   },
   {
    "code": "801952",
@@ -1834,8 +1834,8 @@
    "close": 874.09,
    "prev_close": 910.11,
    "chg_pct": -3.9578,
-   "volume": 206.97,
-   "amount": 570.7
+   "volume": 2.0697,
+   "amount": 5.707
   },
   {
    "code": "801960",
@@ -1847,8 +1847,8 @@
    "close": 2568.77,
    "prev_close": 2568.16,
    "chg_pct": 0.0238,
-   "volume": 929.77,
-   "amount": 7154.79
+   "volume": 9.2977,
+   "amount": 71.5479
   },
   {
    "code": "801962",
@@ -1860,8 +1860,8 @@
    "close": 2165.67,
    "prev_close": 2180.89,
    "chg_pct": -0.6979,
-   "volume": 228.11,
-   "amount": 1285.78
+   "volume": 2.2811,
+   "amount": 12.8578
   },
   {
    "code": "801963",
@@ -1873,8 +1873,8 @@
    "close": 3012.8,
    "prev_close": 3013.71,
    "chg_pct": -0.0302,
-   "volume": 602.17,
-   "amount": 4844.36
+   "volume": 6.0217,
+   "amount": 48.4436
   },
   {
    "code": "801970",
@@ -1886,8 +1886,8 @@
    "close": 1510.32,
    "prev_close": 1533.26,
    "chg_pct": -1.4962,
-   "volume": 1464.85,
-   "amount": 10638.93
+   "volume": 14.6485,
+   "amount": 106.3893
   },
   {
    "code": "801971",
@@ -1899,8 +1899,8 @@
    "close": 1491.2,
    "prev_close": 1512.09,
    "chg_pct": -1.3815,
-   "volume": 1205.82,
-   "amount": 8090.99
+   "volume": 12.0582,
+   "amount": 80.9099
   },
   {
    "code": "801972",
@@ -1912,8 +1912,8 @@
    "close": 1539.88,
    "prev_close": 1571.16,
    "chg_pct": -1.9909,
-   "volume": 259.02,
-   "amount": 2547.95
+   "volume": 2.5902,
+   "amount": 25.4795
   },
   {
    "code": "801980",
@@ -1925,8 +1925,8 @@
    "close": 3010.78,
    "prev_close": 3055.29,
    "chg_pct": -1.4568,
-   "volume": 168.17,
-   "amount": 2438.45
+   "volume": 1.6817,
+   "amount": 24.3845
   },
   {
    "code": "801981",
@@ -1938,8 +1938,8 @@
    "close": 1196.33,
    "prev_close": 1211.97,
    "chg_pct": -1.2905,
-   "volume": 71.28,
-   "amount": 1141.61
+   "volume": 0.7128,
+   "amount": 11.4161
   },
   {
    "code": "801982",
@@ -1951,8 +1951,8 @@
    "close": 4829.97,
    "prev_close": 4935.73,
    "chg_pct": -2.1427,
-   "volume": 86.76,
-   "amount": 1010.45
+   "volume": 0.8676,
+   "amount": 10.1045
   },
   {
    "code": "801991",
@@ -1964,8 +1964,8 @@
    "close": 2281.32,
    "prev_close": 2283.33,
    "chg_pct": -0.088,
-   "volume": 347.77,
-   "amount": 1593.03
+   "volume": 3.4777,
+   "amount": 15.9303
   },
   {
    "code": "801992",
@@ -1977,8 +1977,8 @@
    "close": 3488.8,
    "prev_close": 3468.36,
    "chg_pct": 0.5893,
-   "volume": 1008.06,
-   "amount": 6690.43
+   "volume": 10.0806,
+   "amount": 66.9043
   },
   {
    "code": "801993",
@@ -1990,8 +1990,8 @@
    "close": 1725.61,
    "prev_close": 1751.06,
    "chg_pct": -1.4534,
-   "volume": 490.98,
-   "amount": 4695.88
+   "volume": 4.9098,
+   "amount": 46.9588
   },
   {
    "code": "801994",
@@ -2003,8 +2003,8 @@
    "close": 1397.36,
    "prev_close": 1447.88,
    "chg_pct": -3.4892,
-   "volume": 293.62,
-   "amount": 1581.16
+   "volume": 2.9362,
+   "amount": 15.8116
   },
   {
    "code": "801995",
@@ -2016,8 +2016,8 @@
    "close": 858.29,
    "prev_close": 886.5,
    "chg_pct": -3.1822,
-   "volume": 270.3,
-   "amount": 1449.22
+   "volume": 2.703,
+   "amount": 14.4922
   }
  ]
 }
