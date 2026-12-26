@@ -8,10 +8,11 @@
 提交回仓库; bee 再从仓库取回写进本地申万库。
 
 current/ 字段 (经 akshare index_spot_sw 图例 + 801010 实测核对):
-  l3 昨收盘, l4 今开盘, l5 成交额, l6 最高价, l7 最低价, l8 最新价(收盘后=收盘价),
-  l11 成交量。current/ 无日期字段, 日期由调用方 (当日 CST 日期) 给定,
-  故本脚本只在收盘后跑 (workflow 定在 15:30 CST); 量/额单位未校准,
-  Q 只用 OHLC, 量额仅原样写入备查。
+  l3 昨收盘, l4 今开盘, l5 成交额(万元), l6 最高价, l7 最低价, l8 最新价(收盘后=收盘价),
+  l11 成交量(万股)。current/ 无日期字段, 日期由调用方 (当日 CST 日期) 给定,
+  故本脚本只在收盘后跑 (workflow 定在 15:30 CST); 量/额单位已校准:
+  l5/l11 除以 100 换算成亿元/亿股再写盘 (与本地库口径一致; 2026-12-26 修正,
+  此前 2026-12-25 一日未换算、量/额约大 100 倍, 库内已纠回)。
 
 写盘前校验 (任一失败即整轮停手、零写入、不提交):
   1. L1 须 31 家、L2 须 124 家;
@@ -72,6 +73,10 @@ def fetch_current(level):
     for rec in results:
         code = rec["swindexcode"]
         row = {FIELD_MAP[k]: float(rec[k]) for k in FIELD_MAP}
+        # 单位换算: current/ 的 l5 成交额为万元、l11 成交量为万股, 本地库口径
+        # 是亿元/亿股, 除以 100 再写盘。只在此处换算, 同步端原样写入, 不重复除。
+        row["volume"] = row["volume"] / 100.0
+        row["amount"] = row["amount"] / 100.0
         row["code"] = code
         row["level"] = level
         # 名称字段若有则带上, 没有也不报错 (code 才是主键)
